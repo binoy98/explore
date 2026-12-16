@@ -1,6 +1,6 @@
 # Binoy Manek: website
 
-Live at https://binoy98.github.io/explore/
+Live at https://spacetowonder.in/
 
 ## Put it online
 
@@ -9,7 +9,7 @@ Live at https://binoy98.github.io/explore/
 3. Add every file from this folder. `index.html` replaces the old one.
 4. Choose **Commit changes**, then wait a minute or two and refresh the site.
 
-Starting with a new repository instead? Upload the files, then open **Settings**, **Pages**, choose the `main` branch and save. Then replace `https://binoy98.github.io/explore/` in `index.html` with the new address, so link previews work.
+Starting with a new repository instead? Upload the files, then open **Settings**, **Pages**, choose the `main` branch and save. Then replace `https://spacetowonder.in/` in `index.html` with the new address, so link previews work.
 
 ## What each file does
 
